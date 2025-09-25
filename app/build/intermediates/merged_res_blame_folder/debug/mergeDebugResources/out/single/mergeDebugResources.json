@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.saurabhpatel.musicplayer.app-debug-40:/layout_activity_main.xml.flat",
+        "source": "com.saurabhpatel.musicplayer.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.saurabhpatel.musicplayer.app-debug-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.saurabhpatel.musicplayer.app-main-42:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.saurabhpatel.musicplayer.app-debug-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.saurabhpatel.musicplayer.app-main-42:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.saurabhpatel.musicplayer.app-debug-40:/mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
+        "source": "com.saurabhpatel.musicplayer.app-main-42:/mipmap-anydpi-v26/ic_launcher_foreground.xml"
+    }
+]

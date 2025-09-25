@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="purple_500">#6750A4</color>
+    <color name="white">#FFFFFF</color>
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="app_name">Saurabh Music Player</string>
+    <string name="banner_ad_unit">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="interstitial_ad_unit">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="rewarded_ad_unit">ca-app-pub-3940256099942544/5224354917</string>
+    <style name="Theme.App" parent="Theme.Material3.DayNight.NoActionBar"/>
+</resources>

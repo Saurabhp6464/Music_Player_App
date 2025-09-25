@@ -1,0 +1,2 @@
+rootProject.name = "Saurabh_MusicPlayer"
+include(":app")

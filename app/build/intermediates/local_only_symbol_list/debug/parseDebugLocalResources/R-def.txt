@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_500
+color white
+id btnPause
+id btnPick
+id btnPlay
+id txtTitle
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string admob_app_id
+string app_name
+string banner_ad_unit
+string interstitial_ad_unit
+string rewarded_ad_unit
+style Theme.App
